@@ -2,6 +2,7 @@ import Navbar from '../Components/Navbar';
 import { Outlet, useLocation } from 'react-router';
 import Footer from '../Components/Footer';
 import { useEffect, useState } from 'react';
+import { ToastContainer } from 'react-toastify';
 
 const MainLayouts = () => {
 
@@ -33,6 +34,7 @@ const MainLayouts = () => {
           </main>
         </div>
         <Footer></Footer>
+        <ToastContainer/>
       </div>
     );
 };

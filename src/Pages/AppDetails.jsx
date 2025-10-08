@@ -14,7 +14,7 @@ import {
 import { useSuperApp } from "../Hooks/useSuperApp";
 import { getDataFromLs, saveDataToLs } from "../utilities/LocalStorage";
 import { useState } from "react";
-
+import { toast } from "react-toastify";
 
 
 const AppDetails = () => {
@@ -48,7 +48,9 @@ const { id: paramId } = useParams();
     
          const addLocalStorage = (id) => {
            saveDataToLs(id);
-           setIsInstalled(true);
+             setIsInstalled(true);
+             toast("App is Installed!");
+             
          };
  
   return (
@@ -123,7 +125,7 @@ const { id: paramId } = useParams();
                 <YAxis dataKey="name" type="category" />
                 <Tooltip />
                 <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
-                <Bar dataKey="count" fill="#8884d8" barSize={30} />
+                <Bar dataKey="count" fill="#7F00FF" barSize={30} />
               </BarChart>
             </ResponsiveContainer>
           </div>

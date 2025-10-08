@@ -1,9 +1,16 @@
 import React from "react";
 import downloadIcon from "../assets/icon-downloads.png";
 import ratingIcon from "../assets/icon-ratings.png";
+import { toast } from "react-toastify";
 
 const InstallCard = ({ app, handleRemove }) => {
-    console.log(app);
+  
+
+    const handleUninstall = (id) => {
+        handleRemove(id);
+        toast("App Uninstalled");
+}
+
   return (
     <div className="p-3 bg-white flex justify-between items-center rounded mt-5 border-2 rounded-lg border-purple-800">
       <div className="flex items-center space-x-3">
@@ -27,7 +34,7 @@ const InstallCard = ({ app, handleRemove }) => {
       </div>
       <div>
         <button
-          onClick={() => handleRemove(app.id)}
+          onClick={() => handleUninstall(app.id)}
           className="btn bg-purple-800 text-white"
         >
           Uninstall

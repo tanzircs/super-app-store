@@ -6,12 +6,12 @@ import playStore from "../assets/playStore.png";
 const Banner = () => {
   return (
     <>
-      <div className="flex flex-col justify-center items-center pt-20 bg-[#f5f5f5] ">
-        <h1 className="text-7xl font-bold text-center">
+      <div className="flex flex-col justify-center items-center pt-6 lg:pt-20 bg-[#f5f5f5] ">
+        <h1 className="text-7xl font-bold text-center mb-4">
           We Build <br />
           <span className="text-purple-600 ">Productive</span> Apps
         </h1>
-        <p className="max-w-[1000px] text-center pt-4 pb-8 p-4 lg:p-0">
+        <p className="max-w-[1000px] text-center pt-4 pb-8 p-4 lg:p-0 mb-4">
           At Super App Store, we craft innovative apps designed to make everyday
           life simpler, smarter, and more exciting.Our goal is to turn your
           ideas into digital experiences that truly make an impact.
