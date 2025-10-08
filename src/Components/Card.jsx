@@ -12,7 +12,7 @@ const navigate = useNavigate();
       onClick={() => navigate(`/appDetails/${item.id}`)}
       className="max-w-[1440px] mx-auto"
     >
-      <div className="card bg-base-100 shadow-sm border border-gray-200 ">
+      <div className="card bg-base-100 shadow-sm border border-gray-200 hover:scale-105 transition ease-in-out">
         <figure className="px-5 pt-5 h-[186px] overflow-hidden">
           <img
             src={item.image}
