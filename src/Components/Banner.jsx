@@ -11,7 +11,7 @@ const Banner = () => {
           We Build <br />
           <span className="text-purple-600 ">Productive</span> Apps
         </h1>
-        <p className="max-w-[1000px] text-center pt-4 pb-8">
+        <p className="max-w-[1000px] text-center pt-4 pb-8 p-4 lg:p-0">
           At Super App Store, we craft innovative apps designed to make everyday
           life simpler, smarter, and more exciting.Our goal is to turn your
           ideas into digital experiences that truly make an impact.
@@ -25,7 +25,6 @@ const Banner = () => {
           >
             <img className="w-10" src={appStore} alt="" />
             <div className="text-left">
-              <p className="text-xs">Download on</p>
               <p className="text-sm font-semibold">App Store</p>
             </div>
           </a>
@@ -37,13 +36,12 @@ const Banner = () => {
           >
             <img className="w-10" src={playStore} alt="" />
             <div className="text-left">
-              <p className="text-xs">Get it on</p>
               <p className="text-sm font-semibold">Play Store</p>
             </div>
           </a>
         </div>
 
-        <div>
+        <div className="p-4 lg:p-0">
           <img src={heroBottomImg} alt="" />
         </div>
       </div>

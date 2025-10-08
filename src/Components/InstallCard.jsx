@@ -5,7 +5,7 @@ import ratingIcon from "../assets/icon-ratings.png";
 const InstallCard = ({ app, handleRemove }) => {
     console.log(app);
   return (
-    <div className="p-3 bg-white flex justify-between items-center rounded mt-5">
+    <div className="p-3 bg-white flex justify-between items-center rounded mt-5 border-2 rounded-lg border-purple-800">
       <div className="flex items-center space-x-3">
         <img className="w-[80px] h-[70px]" src={app.image} alt="sdf" />
         <div className="space-y-2">
@@ -28,7 +28,7 @@ const InstallCard = ({ app, handleRemove }) => {
       <div>
         <button
           onClick={() => handleRemove(app.id)}
-          className="btn bg-[#00D390] text-white"
+          className="btn bg-purple-800 text-white"
         >
           Uninstall
         </button>

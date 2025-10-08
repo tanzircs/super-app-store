@@ -22,7 +22,7 @@ const MainLayouts = () => {
       <div className="flex flex-col min-h-screen">
         <Navbar></Navbar>
         <div className="flex-1">
-          <main className="flex-grow relative">
+          <main className="flex-grow relative  mb-10">
             {loading && (
               <div className="absolute inset-0 flex justify-center items-center bg-white/70 backdrop-blur-sm z-50">
                 <span className="loading loading-spinner loading-lg text-primary"></span>

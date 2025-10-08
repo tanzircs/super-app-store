@@ -5,7 +5,7 @@ import { NavLink } from 'react-router';
 
 const Navbar = () => {
     return (
-      <div className="navbar bg-base-100 shadow-sm">
+      <div className="navbar bg-base-100 shadow-sm lg:px-16">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -29,27 +29,42 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <a>Home</a>
-              </li>
-              <li>
-                <a>Apps</a>
-              </li>
-              <li>
-                <a>Installation</a>
-              </li>
+              <NavLink
+                to={"/"}
+                className={({ isActive }) =>
+                  isActive ? "gradient-text !border-b-2 border-purple-500" : ""
+                }
+              >
+                Home
+              </NavLink>
+              <NavLink
+                to={"/all-apps"}
+                className={({ isActive }) =>
+                  isActive ? "gradient-text !border-b-2 border-purple-500" : ""
+                }
+              >
+                App
+              </NavLink>
+              <NavLink
+                to={"/installation"}
+                className={({ isActive }) =>
+                  isActive ? "gradient-text !border-b-2 border-purple-500" : ""
+                }
+              >
+                Installation
+              </NavLink>
             </ul>
           </div>
           <NavLink
             to={"/"}
-            className="flex gap-2 justify-center items-center text-2xl uppercase font-bold  
+            className="flex gap-2 justify-center items-center  lg:text-2xl uppercase lg:font-bold  
            gradient-text"
           >
-            <img className="w-10" src={logo} alt="" /> Super App Store
+            <img className="w-7 lg:w-10" src={logo} alt="" /> Nano Soft
           </NavLink>
         </div>
-        <div className="navbar-center hidden lg:flex">
-          <div className="col-span-3 mt-5 justify-center order-3 flex gap-5 text-[16px] font-medium text-black md:order-2 md:col-span-1 ">
+        <div className="navbar-center hidden lg:flex ">
+          <div className="col-span-3 mt-5 justify-center order-3 flex gap-5 text-[16px] font-medium text-black md:order-2 md:col-span-1 items-center text-center ">
             <NavLink
               to={"/"}
               className={({ isActive }) =>
@@ -80,7 +95,7 @@ const Navbar = () => {
           <a
             href="https://github.com/tanzircs/"
             target="blank"
-            className="btn text-white font-bold text-[16px] bg-gradient-to-br from-[#632EE3] to-[#9F62F2]"
+            className="btn text-white lg:font-bold text-[16px] bg-gradient-to-br from-[#632EE3] to-[#9F62F2]"
           >
             {" "}
             <FaGithub />

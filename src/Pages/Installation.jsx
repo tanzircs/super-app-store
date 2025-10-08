@@ -55,16 +55,16 @@ const Installation = () => {
   return (
     <div className="mt-[70px] space-y-3">
       <h1 className="font-bold text-4xl text-center">Your Installed Apps</h1>
-      <p className="text-gray-400 text-center max-sm:mb-3">
+      <p className="text-gray-400 text-center max-sm:mb-3 p-4 lg:p-0">
         Explore All Trending Apps on the Market developed by us
       </p>
 
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-[1440px] mx-auto ">
         <div className="flex items-center justify-between mb-5">
-          <h1 className="font-semibold text-[#001931] text-2xl">
+          <h1 className="font-semibold text-[#001931] text-2xl p-4 lg:p-0">
             {installedApp.length} Apps Found
           </h1>
-          <div className="dropdown dropdown-end">
+          <div className="dropdown dropdown-end p-4 lg:p-0">
             <label className="form-control w-full max-w-xs">
               <select
                 className="select select-bordered font-semibold"

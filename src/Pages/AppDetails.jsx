@@ -101,14 +101,18 @@ const { id: paramId } = useParams();
             <button
               onClick={() => addLocalStorage(id)}
               disabled={isInstalled}
-              className="btn py-7 px-5 btn-ghost bg-green-500 rounded-md text-white font-semibold text-xl"
+              className={`btn py-7 px-5 btn-ghost ${
+                isInstalled
+                  ? "bg-gray-400 cursor-not-allowed"
+                  : "bg-gradient-to-br from-[#632EE3] to-[#9F62F2]"
+              }  rounded-md text-white font-semibold text-xl`}
             >
               {isInstalled ? "Installed" : `Install Now (${size} MB)`}
             </button>
           </div>
         </div>
 
-        <div className=" mx-auto mt-10 pb-12 border-b-1 border-gray-400">
+        <div className=" mx-auto mt-10 pb-12 border-b-1 border-gray-400 p-4 lg:p-0">
           <h1 className="text-2xl font-semibold text-[#001931 ] mb-5">
             Ratings
           </h1>
@@ -126,8 +130,10 @@ const { id: paramId } = useParams();
         </div>
 
         <div className="mt-10">
-          <h1 className="font-semibold text-2xl text-[#001931]">Description</h1>
-          <p className="text-xl mt-3 font-normal text-gray-500">
+          <h1 className="font-semibold text-2xl text-[#001931] p-4 lg:p-0">
+            Description
+          </h1>
+          <p className="text-xl mt-3 font-normal text-gray-500 p-4 lg:p-0">
             {description}
           </p>
         </div>
