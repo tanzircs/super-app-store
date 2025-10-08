@@ -77,7 +77,11 @@ const Navbar = () => {
           </div>
         </div>
         <div className="navbar-end ">
-          <a className="btn text-white font-bold text-[16px] bg-gradient-to-br from-[#632EE3] to-[#9F62F2]">
+          <a
+            href="https://github.com/tanzircs/"
+            target="blank"
+            className="btn text-white font-bold text-[16px] bg-gradient-to-br from-[#632EE3] to-[#9F62F2]"
+          >
             {" "}
             <FaGithub />
             Contribute

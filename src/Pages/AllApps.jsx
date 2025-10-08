@@ -1,24 +1,37 @@
 import { FaSearch } from "react-icons/fa";
 import { useSuperApp } from "../Hooks/useSuperApp";
 import Card from "../Components/card";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import Error from "./Error";
 
 const AllApps = () => {
-
-
   const { apps } = useSuperApp();
-
-
-
   const [searchTerm, setSearchTerm] = useState("");
+  const [searchData, setSearchData] = useState([]);
+  const [isSearching, setIsSearching] = useState(true);
 
-  const filteredData = apps.filter((item) =>
-    item.title.toLowerCase().trim().includes(searchTerm.toLowerCase().trim())
-  );
+  useEffect(() => {
+    setIsSearching(true);
+    const timer = setTimeout(() => {
+      const sourceApps = apps || [];
+      const searchTrim = searchTerm.trim().toLowerCase();
+
+      if (searchTrim) {
+        const searchResult = sourceApps.filter((data) =>
+          data.title.toLowerCase().includes(searchTrim)
+        );
+        setSearchData(searchResult);
+      } else {
+        setSearchData(sourceApps);
+      }
+      setIsSearching(false);
+    }, 500);
+
+    return () => clearTimeout(timer);
+  }, [searchTerm, apps]);
 
   return (
     <>
-
       <div className="mt-[70px] space-y-3">
         <h1 className="font-bold text-4xl text-center">Our All Applications</h1>
         <p className="text-gray-400 text-center">
@@ -26,10 +39,9 @@ const AllApps = () => {
         </p>
       </div>
 
-
       <div className="mb-5 flex flex-col gap-5 justify-between items-center md:flex-row">
         <h1 className="font-semibold text-2xl text-[#001931]">
-          ({filteredData.length}) Apps Found
+          ({searchData.length}) Apps Found
         </h1>
 
         <div className="flex border ps-4 rounded-md border-[#D2D2D2] items-center justify-center min-w-[400px] text-[#627382]">
@@ -44,18 +56,19 @@ const AllApps = () => {
         </div>
       </div>
 
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
-        {
-          apps.map((item, i) => (
-
+      {isSearching ? (
+        <div className="absolute inset-0 flex justify-center items-center bg-white/70 backdrop-blur-sm z-50">
+          <span className="loading loading-spinner loading-lg text-primary"></span>
+        </div>
+      ) : searchData.length > 0 ? (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
+          {searchData.map((item, i) => (
             <Card item={item} key={i} />
-          ))
-        }
-      </div>
-
-
-
+          ))}
+        </div>
+      ) : (
+        <Error />
+      )}
     </>
   );
 };

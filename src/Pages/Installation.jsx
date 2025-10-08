@@ -1,18 +1,56 @@
 import { useEffect, useState } from "react";
 import { FaArrowDown } from "react-icons/fa6";
 import InstallCard from "../Components/InstallCard";
-import { getDataFromLs } from "../utilities/LocalStorage";
+import { getDataFromLs, removeFromLs } from "../utilities/LocalStorage";
 import { useSuperApp } from "../Hooks/useSuperApp";
 
 const Installation = () => {
   const { apps } = useSuperApp();
   const [installedApp, setInstalledApp] = useState([]);
 
+
   useEffect(() => {
+
     const storedData = getDataFromLs();
+
     const filteredData = apps.filter((data) => storedData.includes(data.id));
+
     setInstalledApp(filteredData);
-  }, [apps]);
+  }, [apps]); 
+
+     const [sortItem, setSortItem] = useState("");
+    
+    const data = getDataFromLs();
+    
+     const matchedData = apps?.filter((item) => data.includes(item.id)) || [];
+
+    
+    
+    const sortOrder = () => {
+ 
+  if (sortItem === "asc") {
+    return [...matchedData].sort((a, b) => a.downloads - b.downloads);
+  } else if (sortItem === "dsc") {
+    return [...matchedData].sort((a, b) => b.downloads - a.downloads);
+  } else {
+    return matchedData;
+  }
+    };
+    
+       console.log(sortOrder);
+    
+  const handleRemove = (id) => {
+
+    removeFromLs(id);
+
+   
+    const remainingApps = installedApp.filter(
+      (currentApp) => currentApp.id !== id
+    );
+
+
+    setInstalledApp(remainingApps);
+  };
 
   return (
     <div className="mt-[70px] space-y-3">
@@ -27,31 +65,23 @@ const Installation = () => {
             {installedApp.length} Apps Found
           </h1>
           <div className="dropdown dropdown-end">
-            <div tabIndex={0} role="button" className="btn m-1">
-              Sort By Size <FaArrowDown />
-            </div>
-            <ul
-              tabIndex={0}
-              className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
-            >
-              <li>
-                <a>Item 1</a>
-              </li>
-              <li>
-                <a>Item 2</a>
-              </li>
-            </ul>
+            <label className="form-control w-full max-w-xs">
+              <select
+                className="select select-bordered font-semibold"
+                value={sortItem}
+                onChange={(e) => setSortItem(e.target.value)}
+              >
+                <option value="none">Sort by Size</option>
+                <option value="asc">Low to High</option>
+                <option value="dsc">High to Low</option>
+              </select>
+            </label>
           </div>
         </div>
 
         <div>
-          {installedApp.map((app) => (
-            <InstallCard
-              key={app.id}
-              appData={app}
-              installedApp={installedApp}
-              setInstalledApp={setInstalledApp}
-            />
+          {sortOrder().map((app) => (
+            <InstallCard key={app.id} app={app} handleRemove={handleRemove} />
           ))}
         </div>
       </div>

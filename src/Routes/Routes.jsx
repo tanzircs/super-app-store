@@ -4,13 +4,14 @@ import MainLayouts from "../Layouts/MainLayouts";
 import AppDetails from "../Pages/AppDetails";
 import Installation from "../Pages/Installation";
 import AllApps from "../Pages/AllApps";
-import ErrorPage from "../Pages/ErrorPage";
+import Error from "../Pages/Error";
+
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayouts />,
-    errorElement: <ErrorPage />,
+    // errorElement: <Error />,
     children: [
       {
         index: true,
@@ -28,7 +29,11 @@ const router = createBrowserRouter([
       {
         path: "/appDetails/:id",
         element: <AppDetails />,
-      },
+        },
+        {
+            path: "*",
+            element: <Error/>
+      }
     ],
   },
 ]);

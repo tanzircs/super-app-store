@@ -23,7 +23,7 @@ const navigate = useNavigate();
           <div className="flex justify-between space-x-35 w-full mt-3">
             <p className="text-green-400 flex justify-center border rounded gap-1 items-center">
               <img className="h-[17px]" src={downloadIcon} alt="" />{" "}
-              {item.downloads}
+              {item.downloads} <span>M</span>
             </p>
             <p className="text-green-500 flex justify-center items-center border rounded gap-1">
               <img className="h-[17px]" src={ratingIcon} alt="" />{" "}

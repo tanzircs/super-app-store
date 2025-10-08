@@ -6,18 +6,28 @@ import {
   BarChart,
   CartesianGrid,
   ResponsiveContainer,
+  Tooltip,
   XAxis,
   YAxis,
 } from "recharts";
 
 import { useSuperApp } from "../Hooks/useSuperApp";
+import { getDataFromLs, saveDataToLs } from "../utilities/LocalStorage";
+import { useState } from "react";
+
+
 
 const AppDetails = () => {
-  const { apps } = useSuperApp();
+
+const { id: paramId } = useParams();
 
 
-  const { id: paramId } = useParams();
-  const matchedData = apps.find((data) => data.id == paramId);
+    const { apps } = useSuperApp();
+
+
+    const matchedData = apps.find((data) => data.id === Number(paramId));
+    
+
   const {
     image,
     title,
@@ -27,11 +37,20 @@ const AppDetails = () => {
     reviews,
     ratings,
     ratingAvg,
-    downloads,
+      downloads,
+    id,
   } = matchedData || [];
-
-  console.log("matchedData");
-
+    
+    
+    const handleLocalStorage = getDataFromLs().includes(id)
+  
+    const [isInstalled, setIsInstalled] = useState(handleLocalStorage);
+    
+         const addLocalStorage = (id) => {
+           saveDataToLs(id);
+           setIsInstalled(true);
+         };
+ 
   return (
     <div>
       <div className="py-20 max-w-7xl mx-auto ">
@@ -56,7 +75,7 @@ const AppDetails = () => {
                   Downloads
                 </p>
                 <h1 className="text-2xl font-black text-[#001931]">
-                  {downloads}
+                  {downloads} <span>M</span>
                 </h1>
               </div>
               <div>
@@ -79,13 +98,16 @@ const AppDetails = () => {
               </div>
             </div>
 
-            <button className="btn py-7 px-5 btn-ghost bg-green-500 rounded-md text-white font-semibold text-xl">
-              Install Now ({size} MB)
+            <button
+              onClick={() => addLocalStorage(id)}
+              disabled={isInstalled}
+              className="btn py-7 px-5 btn-ghost bg-green-500 rounded-md text-white font-semibold text-xl"
+            >
+              {isInstalled ? "Installed" : `Install Now (${size} MB)`}
             </button>
           </div>
         </div>
-  
-              
+
         <div className=" mx-auto mt-10 pb-12 border-b-1 border-gray-400">
           <h1 className="text-2xl font-semibold text-[#001931 ] mb-5">
             Ratings
@@ -95,7 +117,7 @@ const AppDetails = () => {
               <BarChart data={ratings} layout="vertical">
                 <XAxis type="Number" />
                 <YAxis dataKey="name" type="category" />
-
+                <Tooltip />
                 <CartesianGrid stroke="#ccc" strokeDasharray="5 5" />
                 <Bar dataKey="count" fill="#8884d8" barSize={30} />
               </BarChart>

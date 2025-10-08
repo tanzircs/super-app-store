@@ -1,10 +1,10 @@
 [
   {
     "image": "https://picsum.photos/seed/101/200",
-    "title": "WalletWise Budget Planner",
+    "title": "WalletWise Budget",
     "companyName": "Fintech Solutions",
     "id": 101,
-    "description": "Take control of your finances with smart budgeting, expense tracking, and insightful reports. Your path to financial freedom starts here.",
+    "description": "WalletWise Budget Planner empowers you to take full control of your finances with ease and confidence. Track your daily expenses, create smart budgets, and analyze spending habits through insightful charts and reports. Whether you’re saving for a goal or managing monthly bills, WalletWise helps you stay organized and mindful of every transaction. With real-time insights, reminders, and personalized tips, it’s your ultimate partner in achieving lasting financial freedom and smarter money management.",
     "size": 45.5,
     "reviews": 25430,
     "ratingAvg": 4.7,
@@ -22,7 +22,7 @@
     "title": "FocusFlow: To-Do & Tasks",
     "companyName": "Productivity Hub",
     "id": 102,
-    "description": "Organize your life and boost your productivity. A simple, intuitive to-do list and task manager to help you stay focused.",
+    "description": "FocusFlow is the perfect productivity companion designed to help you organize tasks, set goals, and stay focused throughout your day. With a clean, intuitive interface and smart reminders, you can manage everything from daily chores to long-term projects effortlessly. Boost your efficiency with customizable task lists, deadlines, and progress tracking. Whether for work, school, or personal life, FocusFlow keeps your priorities clear and your productivity at its peak, ensuring you always stay ahead of your schedule.",
     "size": 78.2,
     "reviews": 18200,
     "ratingAvg": 4.5,
@@ -40,7 +40,7 @@
     "title": "Starfall Odyssey",
     "companyName": "Quantum Games",
     "id": 103,
-    "description": "Embark on an epic space adventure. Explore galaxies, battle alien fleets, and build your interstellar empire in this stunning RPG.",
+    "description": "Step into the boundless universe of Starfall Odyssey, a visually stunning space RPG where adventure, exploration, and strategy collide. Build your starship fleet, forge alliances, and battle alien forces as you journey across galaxies filled with mystery and danger. Every choice you make shapes your destiny and empire. Experience cinematic battles, immersive storytelling, and breathtaking cosmic worlds that push the limits of imagination. Conquer the stars and prove your place among the legends of the cosmos.",
     "size": 155.0,
     "reviews": 45100,
     "ratingAvg": 4.8,
@@ -58,7 +58,7 @@
     "title": "FitLife Fitness Tracker",
     "companyName": "Wellness Tech",
     "id": 104,
-    "description": "Your personal fitness coach. Track workouts, monitor calories, and achieve your health goals with personalized plans.",
+    "description": "FitLife Fitness Tracker helps you achieve your health and wellness goals with precision and motivation. Track your workouts, calories, heart rate, and sleep patterns with real-time insights. Set personalized fitness goals and watch your progress evolve day by day. Whether you’re a beginner or a fitness enthusiast, FitLife offers tailored recommendations, step challenges, and progress analytics. Stay inspired, stay consistent, and turn every move into measurable success with the ultimate fitness companion in your pocket.",
     "size": 95.8,
     "reviews": 12500,
     "ratingAvg": 4.4,
@@ -76,7 +76,7 @@
     "title": "Pixel Hue Photo Editor",
     "companyName": "Creative Suite Inc.",
     "id": 105,
-    "description": "Unleash your creativity with professional photo editing tools, stunning filters, and intuitive controls.",
+    "description": "Pixel Hue Photo Editor gives you the power to transform your photos into masterpieces. With professional-grade tools, vibrant filters, and one-touch enhancements, you can craft stunning visuals in seconds. Whether you’re retouching portraits, adjusting lighting, or adding creative effects, Pixel Hue makes editing simple yet powerful. Express your artistic vision with layers, brushes, and tone adjustments. Perfect for creators, influencers, and photographers who want to make every image shine with professional precision and creativity.",
     "size": 112.3,
     "reviews": 33250,
     "ratingAvg": 4.6,
@@ -94,7 +94,7 @@
     "title": "ConnectSphere Social",
     "companyName": "Connective Labs",
     "id": 106,
-    "description": "A new way to connect with friends and communities. Share your moments, discover new interests, and stay in touch.",
+    "description": "ConnectSphere Social redefines how you connect and share with friends, family, and communities. Discover trending conversations, post updates, and engage with people who share your interests. From vibrant photo stories to group discussions, the platform makes socializing effortless and fun. Enjoy a personalized feed that adapts to your lifestyle and passions. With privacy-focused design and seamless messaging, ConnectSphere creates a secure, interactive space where real connections thrive beyond likes and comments.",
     "size": 88.0,
     "reviews": 105800,
     "ratingAvg": 4.2,
@@ -112,7 +112,7 @@
     "title": "NutriPal Diet & Recipes",
     "companyName": "Healthy Living Apps",
     "id": 107,
-    "description": "Healthy eating made easy. Find thousands of recipes, track your nutrition, and create meal plans that work for you.",
+    "description": "NutriPal makes healthy eating simple, delicious, and achievable. Discover thousands of nutritious recipes curated by experts, track your daily meals, and balance your diet effortlessly. Whether you’re looking to lose weight, gain muscle, or eat cleaner, NutriPal gives you personalized meal plans that match your lifestyle. With built-in calorie tracking and nutritional breakdowns, you’ll always know what’s fueling your body. Turn your kitchen into a hub of wellness and taste with NutriPal’s smart approach to nutrition.",
     "size": 65.1,
     "reviews": 9800,
     "ratingAvg": 4.9,
@@ -130,7 +130,7 @@
     "title": "Cyber Runner 2077",
     "companyName": "Neon Games",
     "id": 108,
-    "description": "An endless runner set in a dystopian future. Dodge obstacles, collect power-ups, and outrun the system.",
+    "description": "Race through the neon-lit streets of a dystopian future in Cyber Runner 2077. Dodge deadly obstacles, hack systems, and collect high-tech power-ups as you fight to escape the surveillance state. Every run brings new challenges and faster speeds. Customize your cybernetic runner, unlock futuristic gear, and compete with players worldwide. With cinematic visuals, heart-pounding music, and fluid gameplay, Cyber Runner 2077 delivers a thrilling endless-runner experience set in a dark and beautiful cyber world.",
     "size": 130.5,
     "reviews": 21500,
     "ratingAvg": 4.3,
@@ -148,7 +148,7 @@
     "title": "ZenDo: Minimalist Notes",
     "companyName": "Simple Apps Co.",
     "id": 109,
-    "description": "A clean, minimalist approach to note-taking and task management. Declutter your mind and focus on what's important.",
+    "description": "ZenDo offers a calming, minimalist space for note-taking and idea organization. Designed for focus and clarity, it eliminates distractions so you can think freely and capture your thoughts instantly. Organize tasks, jot down ideas, or plan projects in a beautifully clean interface. With cloud sync, your notes stay secure and accessible anywhere. ZenDo’s philosophy is simple—less clutter, more mindfulness. It’s the perfect tool for creatives, students, and professionals who value simplicity, peace, and productivity.",
     "size": 25.0,
     "reviews": 7500,
     "ratingAvg": 4.8,
@@ -166,7 +166,7 @@
     "title": "CleanSweep: File Manager",
     "companyName": "Utility Masters",
     "id": 110,
-    "description": "Free up space on your device with our powerful file manager and cleaner. Find and delete junk files with a single tap.",
+    "description": "CleanSweep File Manager gives you complete control over your device’s storage. Instantly find and delete junk files, duplicate photos, and unused apps to free up valuable space. With its smart scanner and intuitive design, CleanSweep makes optimizing your device effortless. Manage files, move data, and keep your system running smoothly with one tap. Perfect for anyone who values speed and organization, CleanSweep turns clutter into clarity, keeping your phone fast, clean, and efficient.",
     "size": 33.7,
     "reviews": 55900,
     "ratingAvg": 4.6,
@@ -179,184 +179,187 @@
       { "name": "5 star", "count": 36000 }
     ]
   },
-  {
-    "image": "https://picsum.photos/seed/111/200",
-    "title": "MindWell: Meditate & Sleep",
-    "companyName": "Calm Collective",
-    "id": 111,
-    "description": "Find your calm with guided meditations, sleep stories, and relaxing music. Reduce stress and improve your well-being.",
-    "size": 105.2,
-    "reviews": 41300,
-    "ratingAvg": 4.9,
-    "downloads": 4.0,
-    "ratings": [
-      { "name": "1 star", "count": 250 },
-      { "name": "2 star", "count": 450 },
-      { "name": "3 star", "count": 600 },
-      { "name": "4 star", "count": 5000 },
-      { "name": "5 star", "count": 35000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/112/200",
-    "title": "EchoGram Messenger",
-    "companyName": "Secure Chat Inc.",
-    "id": 112,
-    "description": "Fast, secure, and encrypted messaging. Stay connected with high-quality video calls and group chats.",
-    "size": 58.4,
-    "reviews": 150200,
-    "ratingAvg": 4.4,
-    "downloads": 2.0,
-    "ratings": [
-      { "name": "1 star", "count": 9000 },
-      { "name": "2 star", "count": 7200 },
-      { "name": "3 star", "count": 14000 },
-      { "name": "4 star", "count": 30000 },
-      { "name": "5 star", "count": 90000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/113/200",
-    "title": "PuzzleQuest: Brain Teasers",
-    "companyName": "Logic Forge",
-    "id": 113,
-    "description": "Challenge your mind with thousands of unique puzzles, logic games, and brain teasers. Fun for all ages.",
-    "size": 81.9,
-    "reviews": 16700,
-    "ratingAvg": 4.7,
-    "downloads": 1.5,
-    "ratings": [
-      { "name": "1 star", "count": 400 },
-      { "name": "2 star", "count": 300 },
-      { "name": "3 star", "count": 1000 },
-      { "name": "4 star", "count": 3000 },
-      { "name": "5 star", "count": 12000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/114/200",
-    "title": "NetGuard VPN",
-    "companyName": "Digital Privacy",
-    "id": 114,
-    "description": "Secure your internet connection and protect your privacy with our fast and reliable VPN service.",
-    "size": 29.6,
-    "reviews": 68000,
-    "ratingAvg": 4.5,
-    "downloads": 1.2,
-    "ratings": [
-      { "name": "1 star", "count": 3000 },
-      { "name": "2 star", "count": 2000 },
-      { "name": "3 star", "count": 6000 },
-      { "name": "4 star", "count": 15000 },
-      { "name": "5 star", "count": 42000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/115/200",
-    "title": "CoinTrack Crypto Portfolio",
-    "companyName": "BlockChain Devs",
-    "id": 115,
-    "description": "Track all your crypto assets in one place. Real-time prices, market charts, and portfolio analysis.",
-    "size": 72.0,
-    "reviews": 14300,
-    "ratingAvg": 4.6,
-    "downloads": 9.0,
-    "ratings": [
-      { "name": "1 star", "count": 500 },
-      { "name": "2 star", "count": 400 },
-      { "name": "3 star", "count": 1400 },
-      { "name": "4 star", "count": 3000 },
-      { "name": "5 star", "count": 9000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/116/200",
-    "title": "VibeLink Music Discovery",
-    "companyName": "AudioVerse",
-    "id": 116,
-    "description": "Discover new music and playlists tailored to your taste. A social platform for music lovers.",
-    "size": 91.3,
-    "reviews": 29800,
-    "ratingAvg": 4.1,
-    "downloads": 3.5,
-    "ratings": [
-      { "name": "1 star", "count": 2500 },
-      { "name": "2 star", "count": 2300 },
-      { "name": "3 star", "count": 4000 },
-      { "name": "4 star", "count": 6000 },
-      { "name": "5 star", "count": 15000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/117/200",
-    "title": "TaskMaster Pro",
-    "companyName": "Efficiency Labs",
-    "id": 117,
-    "description": "A powerful project management tool for teams. Collaborate, track progress, and hit your deadlines.",
-    "size": 68.7,
-    "reviews": 4500,
-    "ratingAvg": 4.8,
-    "downloads": 2.5,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 50 },
-      { "name": "3 star", "count": 100 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 3500 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/118/200",
-    "title": "LensFlare Camera",
-    "companyName": "PhotoGeniX",
-    "id": 118,
-    "description": "A professional camera app with manual controls, RAW support, and real-time filters to capture the perfect shot.",
-    "size": 124.0,
-    "reviews": 11200,
-    "ratingAvg": 4.5,
-    "downloads": 1.0,
-    "ratings": [
-      { "name": "1 star", "count": 450 },
-      { "name": "2 star", "count": 350 },
-      { "name": "3 star", "count": 900 },
-      { "name": "4 star", "count": 2500 },
-      { "name": "5 star", "count": 7000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/119/200",
-    "title": "FileOrb Cloud Storage",
-    "companyName": "InfraCloud",
-    "id": 119,
-    "description": "Access your files from anywhere with our secure cloud storage. Simple sharing, automatic backups, and generous free space.",
-    "size": 55.5,
-    "reviews": 48300,
-    "ratingAvg": 4.7,
-    "downloads": 8.0,
-    "ratings": [
-      { "name": "1 star", "count": 1000 },
-      { "name": "2 star", "count": 800 },
-      { "name": "3 star", "count": 2500 },
-      { "name": "4 star", "count": 10000 },
-      { "name": "5 star", "count": 34000 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/seed/120/200",
-    "title": "Budgetly: Simple Money",
-    "companyName": "Fintech Solutions",
-    "id": 120,
-    "description": "An incredibly simple app to track your daily expenses. No complicated features, just easy money management.",
-    "size": 22.8,
-    "reviews": 8900,
-    "ratingAvg": 4.9,
-    "downloads": 7.5,
-    "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 200 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 8000 }
-    ]
-  }
+
+    {
+      "image": "https://picsum.photos/seed/111/200",
+      "title": "SafeNet: Security & Antivirus",
+      "companyName": "CyberGuard Systems",
+      "id": 111,
+      "description": "SafeNet protects your device from viruses, malware, and online threats in real time. With advanced AI-driven scanning and instant threat detection, your data stays private and secure. Enjoy safe browsing, app protection, and anti-phishing tools without slowing down your device. Whether you’re shopping, banking, or streaming, SafeNet shields you from hidden risks and keeps your digital life worry-free. Experience complete protection and peace of mind with SafeNet’s cutting-edge security technology.",
+      "size": 84.3,
+      "reviews": 35500,
+      "ratingAvg": 4.7,
+      "downloads": 5.1,
+      "ratings": [
+        { "name": "1 star", "count": 800 },
+        { "name": "2 star", "count": 950 },
+        { "name": "3 star", "count": 1700 },
+        { "name": "4 star", "count": 6400 },
+        { "name": "5 star", "count": 25650 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/112/200",
+      "title": "NoteNest: Smart Notes",
+      "companyName": "CloudSync Apps",
+      "id": 112,
+      "description": "NoteNest helps you capture ideas, to-dos, and inspirations in one elegant, organized place. Write notes, add checklists, attach photos, and sync instantly across all devices. With smart search and voice-to-text support, finding and recording information is effortless. Whether you’re managing projects, journaling, or studying, NoteNest adapts to your needs. Keep your thoughts safe, accessible, and beautifully arranged with NoteNest — your intelligent companion for every idea worth keeping.",
+      "size": 52.8,
+      "reviews": 31200,
+      "ratingAvg": 4.6,
+      "downloads": 3.7,
+      "ratings": [
+        { "name": "1 star", "count": 700 },
+        { "name": "2 star", "count": 800 },
+        { "name": "3 star", "count": 1400 },
+        { "name": "4 star", "count": 6200 },
+        { "name": "5 star", "count": 22100 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/113/200",
+      "title": "EduLink: Online Courses",
+      "companyName": "LearnHub Technologies",
+      "id": 113,
+      "description": "EduLink connects you to thousands of expert-led courses from around the world. Learn at your own pace with interactive lessons, quizzes, and certifications in topics ranging from technology to business and design. Track your progress and gain real-world skills that boost your career. Whether you’re a student, a professional, or a lifelong learner, EduLink makes quality education accessible anytime, anywhere. Discover knowledge without limits with EduLink — where learning meets opportunity.",
+      "size": 95.1,
+      "reviews": 42500,
+      "ratingAvg": 4.8,
+      "downloads": 6.4,
+      "ratings": [
+        { "name": "1 star", "count": 1000 },
+        { "name": "2 star", "count": 900 },
+        { "name": "3 star", "count": 1900 },
+        { "name": "4 star", "count": 7000 },
+        { "name": "5 star", "count": 31700 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/114/200",
+      "title": "EcoTrack: Carbon Footprint",
+      "companyName": "GreenTech Labs",
+      "id": 114,
+      "description": "EcoTrack empowers you to make eco-friendly choices by tracking your carbon footprint. Measure your daily impact from travel, food, and energy use, then get personalized suggestions to reduce it. Join global challenges, set sustainability goals, and see your progress with visual reports. Every small change counts — EcoTrack turns your actions into meaningful environmental impact. Take the first step toward a greener future and live consciously with EcoTrack by your side.",
+      "size": 68.9,
+      "reviews": 28600,
+      "ratingAvg": 4.6,
+      "downloads": 3.5,
+      "ratings": [
+        { "name": "1 star", "count": 600 },
+        { "name": "2 star", "count": 700 },
+        { "name": "3 star", "count": 1600 },
+        { "name": "4 star", "count": 6200 },
+        { "name": "5 star", "count": 19500 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/115/200",
+      "title": "HomeEase: Smart Living",
+      "companyName": "ComfortWare Solutions",
+      "id": 115,
+      "description": "HomeEase brings smart living to your fingertips. Control lights, appliances, and security systems from one intuitive dashboard. Automate your routines, monitor energy use, and create personalized home environments that suit your lifestyle. Compatible with major smart devices, HomeEase makes your home more comfortable, efficient, and secure. Whether you’re at home or away, manage everything effortlessly and enjoy true convenience with HomeEase — your personal assistant for smarter, connected living.",
+      "size": 88.7,
+      "reviews": 37400,
+      "ratingAvg": 4.7,
+      "downloads": 4.8,
+      "ratings": [
+        { "name": "1 star", "count": 900 },
+        { "name": "2 star", "count": 1100 },
+        { "name": "3 star", "count": 1600 },
+        { "name": "4 star", "count": 6500 },
+        { "name": "5 star", "count": 27200 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/116/200",
+      "title": "BookHaven: eBook Library",
+      "companyName": "LitWorld Publishers",
+      "id": 116,
+      "description": "BookHaven opens the door to endless reading possibilities. Access thousands of eBooks across genres — from classics to bestsellers and new releases. Customize your reading experience with adjustable fonts, dark mode, and offline access. Save favorites, highlight quotes, and sync your library across devices. Whether you’re a casual reader or a bookworm, BookHaven is your cozy corner for inspiration, imagination, and knowledge — all within a single beautiful app.",
+      "size": 71.5,
+      "reviews": 31000,
+      "ratingAvg": 4.8,
+      "downloads": 5.2,
+      "ratings": [
+        { "name": "1 star", "count": 600 },
+        { "name": "2 star", "count": 800 },
+        { "name": "3 star", "count": 1400 },
+        { "name": "4 star", "count": 6800 },
+        { "name": "5 star", "count": 21400 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/117/200",
+      "title": "FoodieFi: Restaurant Finder",
+      "companyName": "UrbanEats Labs",
+      "id": 117,
+      "description": "FoodieFi helps you discover the best dining experiences near you. Explore restaurants, cafes, and hidden gems by location, rating, or cuisine. View menus, photos, and user reviews before you dine. Whether you’re craving street food or fine dining, FoodieFi makes finding your next meal fast and fun. Save your favorites, share recommendations, and satisfy your cravings wherever you are with FoodieFi — your ultimate guide to great taste.",
+      "size": 63.4,
+      "reviews": 29400,
+      "ratingAvg": 4.5,
+      "downloads": 3.6,
+      "ratings": [
+        { "name": "1 star", "count": 900 },
+        { "name": "2 star", "count": 1000 },
+        { "name": "3 star", "count": 1800 },
+        { "name": "4 star", "count": 6200 },
+        { "name": "5 star", "count": 19500 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/118/200",
+      "title": "PetPal: Animal Care Guide",
+      "companyName": "Pawfect Apps",
+      "id": 118,
+      "description": "PetPal is your ultimate pet care companion. Get expert advice on feeding, grooming, training, and health for all your furry friends. Track vet visits, schedule reminders for vaccines, and connect with local pet services easily. Whether you’re a new pet owner or an experienced caregiver, PetPal ensures your pets are happy and healthy every day. Because caring for your pets should be simple, loving, and full of joy — with PetPal.",
+      "size": 70.2,
+      "reviews": 27800,
+      "ratingAvg": 4.7,
+      "downloads": 3.9,
+      "ratings": [
+        { "name": "1 star", "count": 700 },
+        { "name": "2 star", "count": 900 },
+        { "name": "3 star", "count": 1600 },
+        { "name": "4 star", "count": 6000 },
+        { "name": "5 star", "count": 20600 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/119/200",
+      "title": "TaskTrek: Team Projects",
+      "companyName": "WorkFlow Systems",
+      "id": 119,
+      "description": "TaskTrek simplifies teamwork with powerful yet easy-to-use project management tools. Assign tasks, track progress, and collaborate in real time with your team. Integrated chat, file sharing, and deadline tracking keep everyone aligned and productive. Whether you’re managing a startup or a global team, TaskTrek helps you plan smarter, communicate better, and achieve results faster. Turn chaos into clarity with TaskTrek — where great teams get things done together.",
+      "size": 97.8,
+      "reviews": 45600,
+      "ratingAvg": 4.8,
+      "downloads": 6.7,
+      "ratings": [
+        { "name": "1 star", "count": 900 },
+        { "name": "2 star", "count": 1000 },
+        { "name": "3 star", "count": 1600 },
+        { "name": "4 star", "count": 7200 },
+        { "name": "5 star", "count": 34900 }
+      ]
+    },
+    {
+      "image": "https://picsum.photos/seed/120/200",
+      "title": "StyleSync: Fashion Trends",
+      "companyName": "GlamTech Co.",
+      "id": 120,
+      "description": "StyleSync keeps you up to date with the latest fashion trends, outfit ideas, and style inspiration. Discover curated looks, get personalized recommendations, and shop your favorite brands seamlessly. Whether you’re exploring casual wear or high fashion, StyleSync helps you express your unique identity with confidence. Follow influencers, create your wardrobe mood board, and stay stylish every day. Redefine your fashion journey and let StyleSync be your digital stylist for every occasion.",
+      "size": 86.3,
+      "reviews": 32800,
+      "ratingAvg": 4.7,
+      "downloads": 4.4,
+      "ratings": [
+        { "name": "1 star", "count": 800 },
+        { "name": "2 star", "count": 1000 },
+        { "name": "3 star", "count": 1500 },
+        { "name": "4 star", "count": 6400 },
+        { "name": "5 star", "count": 23100 }
+      ]
+    }
+
+
 ]
