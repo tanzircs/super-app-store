@@ -1,17 +1,33 @@
 import { createBrowserRouter } from "react-router";
 import Home from "../Pages/Home";
 import MainLayouts from "../Layouts/MainLayouts";
+import AppDetails from "../Pages/AppDetails";
+import Installation from "../Pages/Installation";
+import AllApps from "../Pages/AllApps";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayouts />,
-    errorElement: <Error />,
-    hydrateFallbackElement: <p>Loading...</p>,
+    errorElement: <ErrorPage />,
     children: [
       {
         index: true,
         element: <Home />,
+      },
+      {
+        path: "/all-apps",
+        element: <AllApps />,
+      },
+      {
+        path: "/installation",
+        element: <Installation />,
+      },
+
+      {
+        path: "/appDetails/:id",
+        element: <AppDetails />,
       },
     ],
   },

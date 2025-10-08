@@ -1,16 +1,39 @@
-import React from 'react';
+import React from "react";
 import downloadIcon from "../assets/icon-downloads.png";
 import ratingIcon from "../assets/icon-ratings.png";
- 
+import { useNavigate } from "react-router";
 
-const Card = () => {
-    
+const Card = ({ item }) => {
 
-    return (
-      <div >
-        
+const navigate = useNavigate();
+
+  return (
+    <div onClick={() => navigate(`/appDetails/${item.id}`)}>
+      <div className="card bg-base-100 shadow-sm border border-gray-200">
+        <figure className="px-5 pt-5 h-[186px] overflow-hidden">
+          <img
+            src={item.image}
+            alt=""
+            className="rounded-xl object-cover w-50 h-full"
+          />
+        </figure>
+        <div className="card-body">
+          <h2 className="text-xl font-bold">{item.title}</h2>
+
+          <div className="flex justify-between space-x-35 w-full mt-3">
+            <p className="text-green-400 flex justify-center border rounded gap-1 items-center">
+              <img className="h-[17px]" src={downloadIcon} alt="" />{" "}
+              {item.downloads}
+            </p>
+            <p className="text-green-500 flex justify-center items-center border rounded gap-1">
+              <img className="h-[17px]" src={ratingIcon} alt="" />{" "}
+              {item.ratingAvg}
+            </p>
+          </div>
+        </div>
       </div>
-    );
+    </div>
+  );
 };
 
 export default Card;

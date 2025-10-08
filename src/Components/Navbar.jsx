@@ -40,22 +40,40 @@ const Navbar = () => {
               </li>
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl">
-            <img className="w-8 h-8" src={logo} alt="" />{" "}
-            <span>Super App Store</span>
-          </a>
+          <NavLink
+            to={"/"}
+            className="flex gap-2 justify-center items-center text-2xl uppercase font-bold  
+           gradient-text"
+          >
+            <img className="w-10" src={logo} alt="" /> Super App Store
+          </NavLink>
         </div>
         <div className="navbar-center hidden lg:flex">
           <div className="col-span-3 mt-5 justify-center order-3 flex gap-5 text-[16px] font-medium text-black md:order-2 md:col-span-1 ">
             <NavLink
+              to={"/"}
               className={({ isActive }) =>
                 isActive ? "gradient-text !border-b-2 border-purple-500" : ""
               }
             >
               Home
             </NavLink>
-            <NavLink>App</NavLink>
-            <NavLink>Installation</NavLink>
+            <NavLink
+              to={"/all-apps"}
+              className={({ isActive }) =>
+                isActive ? "gradient-text !border-b-2 border-purple-500" : ""
+              }
+            >
+              App
+            </NavLink>
+            <NavLink
+              to={"/installation"}
+              className={({ isActive }) =>
+                isActive ? "gradient-text !border-b-2 border-purple-500" : ""
+              }
+            >
+              Installation
+            </NavLink>
           </div>
         </div>
         <div className="navbar-end ">

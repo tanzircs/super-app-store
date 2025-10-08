@@ -2,6 +2,7 @@ import React from "react";
 import Banner from "../Components/Banner";
 import { useSuperApp } from "../Hooks/useSuperApp";
 import Card from "../Components/card";
+import { Link } from "react-router";
 
 const Home = () => {
     const { apps } = useSuperApp();
@@ -12,23 +13,26 @@ const Home = () => {
     <>
       <Banner />
 
+      <div className="mt-[70px] space-y-3">
+        <h1 className="font-bold text-4xl text-center">Trending Apps</h1>
+        <p className="text-gray-400 text-center">
+          Explore All Trending Apps on the Market developed by us
+        </p>
+      </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 p-5">
         {featureApp.map((item) => (
-          <div key={item.id} className="border p-4 rounded shadow">
-            <img
-              src={item.image}
-              alt={item.title}
-              className="w-[300px] h-[300px] object-cover mb-2"
-            />
-            <h2 className="font-bold text-lg">{item.title}</h2>
-            <p className="text-gray-600">{item.description}</p>
-            <p className="text-sm mt-1">
-              Downloads: {item.downloads.toLocaleString()}
-            </p>
-            <p className="text-sm">Rating: {item.ratingAvg}</p>
-          </div>
+          <Card key={item.id} item={item} />
         ))}
+      </div>
+
+      <div className="flex  justify-center items-center">
+        <Link
+          to={"/all-apps"}
+          className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white w-40 mt-[40px] h-12"
+        >
+          Show All
+        </Link>
       </div>
     </>
   );
