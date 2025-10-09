@@ -63,7 +63,7 @@ const AllApps = () => {
 
         {isSearching ? (
           <div className="absolute inset-0 flex justify-center items-center bg-white/70 backdrop-blur-sm z-50">
-            <span className="loading loading-spinner loading-lg text-primary"></span>
+            <span className="loading loading-spinner loading-lg text-primary"></span> 
           </div>
         ) : searchData.length > 0 ? (
           <div className="grid  grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-16 ">

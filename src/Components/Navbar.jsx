@@ -64,7 +64,7 @@ const Navbar = () => {
           </NavLink>
         </div>
         <div className="navbar-center hidden lg:flex ">
-          <div className="col-span-3 mt-5 justify-center order-3 flex gap-5 text-[16px] font-medium text-black md:order-2 md:col-span-1 items-center text-center ">
+          <div className="col-span-3 justify-center order-3 flex gap-5 text-[16px] font-medium text-black md:order-2 md:col-span-1 items-center text-center ">
             <NavLink
               to={"/"}
               className={({ isActive }) =>

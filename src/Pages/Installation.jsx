@@ -8,46 +8,36 @@ const Installation = () => {
   const { apps } = useSuperApp();
   const [installedApp, setInstalledApp] = useState([]);
 
-
   useEffect(() => {
-
     const storedData = getDataFromLs();
 
     const filteredData = apps.filter((data) => storedData.includes(data.id));
 
     setInstalledApp(filteredData);
-  }, [apps]); 
+  }, [apps]);
 
-     const [sortItem, setSortItem] = useState("");
-    
-    const data = getDataFromLs();
-    
-     const matchedData = apps?.filter((item) => data.includes(item.id)) || [];
+  const [sortItem, setSortItem] = useState("");
 
-    
-    
-    const sortOrder = () => {
- 
-  if (sortItem === "asc") {
-    return [...matchedData].sort((a, b) => a.downloads - b.downloads);
-  } else if (sortItem === "dsc") {
-    return [...matchedData].sort((a, b) => b.downloads - a.downloads);
-  } else {
-    return matchedData;
-  }
-    };
-    
-       console.log(sortOrder);
-    
+  const data = getDataFromLs();
+
+  const matchedData = apps?.filter((item) => data.includes(item.id)) || [];
+
+  const sortOrder = () => {
+    if (sortItem === "asc") {
+      return [...matchedData].sort((a, b) => a.downloads - b.downloads);
+    } else if (sortItem === "dsc") {
+      return [...matchedData].sort((a, b) => b.downloads - a.downloads);
+    } else {
+      return matchedData;
+    }
+  };
+
   const handleRemove = (id) => {
-
     removeFromLs(id);
 
-   
     const remainingApps = installedApp.filter(
       (currentApp) => currentApp.id !== id
     );
-
 
     setInstalledApp(remainingApps);
   };
